@@ -1,21 +1,18 @@
-.gradle
-**/build/
-!**/src/**/build/
+.DS_Store
+.gradle/
+.idea/
+build/
+*/build/
+*/.gradle/
+*.iml
+__pycache__/
+*.pyc
+backend-example/.venv/
+backend-example/artifacts/
+examples/*/artifacts/
 
-# Ignore Gradle GUI config
+# Gradle and IDE leftovers from example sources
+**/.project
+**/.classpath
 gradle-app.setting
-
-# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
-!gradle-wrapper.jar
-
-# Avoid ignore Gradle wrappper properties
-!gradle-wrapper.properties
-
-# Cache of project
 .gradletasknamecache
-
-# Eclipse Gradle plugin generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath

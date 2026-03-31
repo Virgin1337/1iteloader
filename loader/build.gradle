@@ -1,0 +1,32 @@
+plugins {
+    id 'fabric-loom'
+    id 'java-library'
+    id 'maven-publish'
+}
+
+base {
+    archivesName = '1ite-loader'
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings 'net.fabricmc:yarn:1.21.11+build.4:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.17.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+publishing {
+    publications {
+        create('mavenJava', MavenPublication) {
+            artifactId = '1ite-loader'
+            from components.java
+        }
+    }
+}

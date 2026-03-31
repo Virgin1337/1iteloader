@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "dev.isxander.zoomify.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "hooks.MinecraftClientMixin",
+    "spyglass.AbstractClientPlayerEntityMixin",
+    "spyglass.InGameHudMixin",
+    "spyglass.SpyglassItemMixin",
+    "zoom.GameRendererMixin",
+    "zoom.MouseMixin",
+    "zoom.secondary.GameRendererMixin",
+    "zoom.secondary.GuiMixin"
+  ]
+}

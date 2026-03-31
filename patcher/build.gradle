@@ -1,0 +1,15 @@
+plugins {
+    id 'application'
+}
+
+base {
+    archivesName = '1ite-patcher'
+}
+
+dependencies {
+    implementation 'com.google.code.gson:gson:2.11.0'
+}
+
+application {
+    mainClass = 'dev.liteloader.patcher.Main'
+}

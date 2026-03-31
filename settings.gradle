@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+    }
+
+    plugins {
+        id 'fabric-loom' version '1.13.6'
+    }
+}
+
+rootProject.name = '1iteLoader'
+include 'loader', 'patcher'
